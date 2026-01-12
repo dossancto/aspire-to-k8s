@@ -1,0 +1,33 @@
+{
+  "projectPath": ".",
+  "inputPath": "aspirate-output",
+  "outputPath": "aspirate-output",
+  "namespace": "sen",
+  "containerImageTags": [
+    "latest"
+  ],
+  "imagePullPolicy": "Always",
+  "containerBuilder": "docker",
+  "containerRepositoryPrefix": "dossancto",
+  "kubeContext": "minikube",
+  "outputFormat": "kustomize",
+  "skipFinalKustomizeGeneration": false,
+  "privateRegistryEmail": "aspir8@aka.ms",
+  "includeDashboard": true,
+  "useCustomNamespace": true,
+  "secrets": {
+    "salt": "I3DgwNeI84tQQDRm",
+    "hash": "JoC5YoIPNY7po1fq4FYpdIhDwc9V1K/KiZwmWL6xgs4=",
+    "secrets": {
+      "cache-password": {
+        "value": "I3DgwNeI84tQQDRm3hhFgNqo4xilj3TCqCxBK\u002B8hvgnCGIx7GgRDEcmJBSOQhRs6nyU="
+      },
+      "cache": {},
+      "apiservice": {},
+      "webfrontend": {
+        "ConnectionStrings__cache": "I3DgwNeI84tQQDRmp64JOPPetp6akL2sLurU7L8DljDRcPcJVUomGfyjJwDKnBdX\u002BVVJlIktqEuivHEiyMREq9TnzNTy8Q=="
+      }
+    }
+  },
+  "processAllComponents": true
+}
